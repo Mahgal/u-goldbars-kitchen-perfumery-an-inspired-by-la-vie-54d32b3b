@@ -26,7 +26,8 @@ How the recipe is built:
   moved to the very end and gained a stop condition
   (itch or redness), so safety reads as instruction,
   not decoration.
-* Gate is 800 characters. The recipe fits, untrimmed.
+* Gate is 800 characters; 644 leaves the recipe room
+  to breathe on one screen while weighing.
 """
 import hashlib
 import json
